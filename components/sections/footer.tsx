@@ -66,7 +66,7 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="https://https://www.youtube.com/channel/UCNb7mkCNBFjPOUDZ_LTJEgw"
+                  href="https://www.youtube.com/channel/UCNb7mkCNBFjPOUDZ_LTJEgw"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-2.5 text-[0.92rem] text-foreground/65 hover:text-primary"
